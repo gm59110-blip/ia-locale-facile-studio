@@ -23,6 +23,22 @@ IA Locale Facile Studio ne livre ni moteur ni modèle. L'installation téléchar
 | ControlNet Union SDXL | Apache 2.0 | https://huggingface.co/xinsir/controlnet-union-sdxl-1.0 |
 | Real-ESRGAN | BSD 3-Clause | https://github.com/xinntao/Real-ESRGAN |
 | Qwen 3 4B, traduction des prompts | Voir la page du modèle | https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF |
+| Inkling 2 Mini (Thinking Machines Lab), versions GGUF GSQ-RCO de l'ISTA DASLab | Apache 2.0, avec la Model Acceptable Use Policy de Thinking Machines Lab (https://thinkingmachines.ai/model-acceptable-use-policy/) | https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF |
+| ACE-Step 1.5 Turbo et 1.5 XL Turbo, musique | MIT (ACE-Step), fichiers ComfyUI publiés sous Apache 2.0 par Comfy-Org | https://huggingface.co/Comfy-Org/ACE-Step-1.5 |
+
+## Mentions demandées par certaines licences
+
+L'application ne contient pas ces modèles : elle les télécharge sur demande depuis leur page officielle.
+
+- **Krea-2 Turbo** : Krea 2 is licensed under the Krea 2 Community License Agreement. For more information, visit
+  https://krea.ai/krea-2-licensing. La licence impose un filtrage du contenu : l'application vérifie chaque image créée
+  avec ce modèle à l'aide du détecteur Falconsai (nsfw_image_detection), même quand les contenus 18+ sont activés.
+- **SDXL Turbo** et **Stable Audio** : Powered by Stability AI. This Stability AI Model is licensed under the Stability AI
+  Community License, Copyright © Stability AI Ltd. All Rights Reserved. Licence : https://stability.ai/community-license
+  (usage commercial gratuit sous 1 million de dollars de chiffre d'affaires annuel, après inscription).
+- **DreamShaper 8** et **AbsoluteReality 1.8.1** (Lykon) : CreativeML OpenRAIL-M, avec les autorisations publiées par
+  l'auteur sur Civitai. Leur auteur interdit de vendre ces modèles : l'application ne les télécharge pas, chacun peut
+  les ajouter lui-même depuis leur page officielle (installation manuelle).
 
 ## Bibliothèques Python
 
