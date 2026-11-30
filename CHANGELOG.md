@@ -5,6 +5,15 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.1.1 (30 novembre 2026)
+
+### Correctif urgent
+- **Fenêtre entièrement noire au lancement (Gratuite et Premium)** : dans la 1.1.0, une faute de frappe dans le fichier
+  de l'interface (un retour à la ligne au milieu d'un texte, dans la liste des modèles) empêchait toute l'interface de se
+  charger. L'application s'affiche de nouveau normalement. Aucune autre modification : tes modèles, créations et
+  réglages ne sont pas touchés.
+- L'entraînement LoRA SDXL et SD 1.5 (Premium) reste en pause : il reviendra dans la 1.1.2.
+
 ## 1.1.0 (29 novembre 2026)
 
 ### Vidéo
