@@ -5,6 +5,40 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.2.0 (1er décembre 2026)
+
+### Nouveaux modèles dans l'édition gratuite
+- **Qwen-Image 2512** : images détaillées et texte lisible dans l'image (affiches, logos), en 4 étapes. 6 versions.
+- **Qwen-Image-Edit 2511** : retouche une image sur simple consigne écrite (changer un objet, un texte, une matière),
+  ou combine jusqu'à 3 images. 6 versions.
+- **SenseNova U1.6 8B MoT** (version int8, 8 étapes) : crée et retouche des images avec le même modèle.
+- **MOSS-SoundEffect v2.0** : bruitages et ambiances jusqu'à 30 secondes en 48 kHz (Audio > Effets). Il s'installe avec
+  son propre moteur au premier téléchargement.
+- **Kandinsky ImageSR 2.0** : nouvel agrandisseur qui recrée les détails, à choisir dans « Agrandisseur » (réglages de
+  création) ou pour le bouton Agrandir.
+- **Modèles de langue** : DeepSeek R1 0528 (8B) et Ministral 3 3B.
+
+### Nouveautés de l'édition Premium
+- **Copier un mouvement (Wan Animate 2)** : ton personnage reprend les gestes d'une vidéo (danse, marche, salut...).
+- **Wan 2.2 14B** texte vers vidéo et image vers vidéo, en 4 étapes, 6 versions chacun.
+- **Ming-Image 0.2 Design** : affiches, pages web et mises en page avec du texte.
+- **SenseNova U1.6** en bf16 et en version rapide (4 étapes).
+- **Agrandir une vidéo (Kandinsky 6.0 VSR 2.0)** : réservé aux très grosses machines (16 Go de mémoire vidéo et 64 Go
+  de mémoire vive au minimum).
+- **Modèles de langue** : DeepSeek R1 (7B, 32B), Mistral 7B, Mistral Nemo, Mistral Small 3.2 en précision haute,
+  Ministral 3 (8B, 14B), gpt-oss 20B et 120B (très grosse machine), et Ternary Bonsai 2.5 27B pour coder des applis
+  Windows et Android.
+
+### Moteur
+- **ComfyUI passe en version 0.46** : la mise à jour se fait toute seule au premier lancement (environ une minute).
+  Tes modèles, créations et réglages ne sont pas touchés.
+
+### Catalogue
+- 197 versions de modèles d'images, de vidéo, d'audio et d'outils (28 familles) et 26 modèles de langue, dont 151
+  installables en un clic avec Premium.
+- MiniMax-H3-Image n'est pas proposé : sa licence l'interdit dans l'Union européenne, au Royaume-Uni, en Corée du Sud
+  et aux États-Unis. Kandinsky 6.0 (vidéo avec son) non plus : son décodeur audio est sous licence non commerciale.
+
 ## 1.1.1 (30 novembre 2026)
 
 ### Corrections

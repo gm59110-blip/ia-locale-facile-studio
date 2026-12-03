@@ -24,6 +24,17 @@ IA Locale Facile Studio ne livre ni moteur ni modèle. L'installation téléchar
 | Real-ESRGAN | BSD 3-Clause | https://github.com/xinntao/Real-ESRGAN |
 | Qwen 3 4B, traduction des prompts | Voir la page du modèle | https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF |
 | Inkling 2 Mini (Thinking Machines Lab), versions GGUF GSQ-RCO de l'ISTA DASLab | Apache 2.0, avec la Model Acceptable Use Policy de Thinking Machines Lab (https://thinkingmachines.ai/model-acceptable-use-policy/) | https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF |
+| DeepSeek R1 0528 Qwen3 8B et DeepSeek R1 Distill 7B, 14B, 32B (DeepSeek), versions GGUF d'Unsloth | MIT | https://huggingface.co/deepseek-ai |
+| Mistral 7B v0.3, Mistral Nemo, Mistral Small 3.2, Ministral 3 (Mistral AI) | Apache 2.0 | https://huggingface.co/mistralai |
+| gpt-oss 20B et 120B (OpenAI), versions GGUF de ggml-org | Apache 2.0, avec la politique d'usage de gpt-oss (https://github.com/openai/gpt-oss/blob/main/USAGE_POLICY) | https://huggingface.co/openai |
+| Qwen-Image 2512 et Qwen-Image-Edit 2511 (Alibaba Qwen), versions GGUF d'Unsloth et fichiers Comfy-Org | Apache 2.0 | https://huggingface.co/Qwen |
+| Qwen-Image Lightning et Wan 2.2 lightx2v (accélérateurs) | Apache 2.0 | https://huggingface.co/lightx2v |
+| Wan 2.2 14B et Wan Animate 2 (Alibaba Wan), versions GGUF de QuantStack et fichiers Comfy-Org | Apache 2.0 | https://huggingface.co/Wan-AI |
+| SenseNova U1.6 8B MoT (SenseTime) | Apache 2.0 | https://huggingface.co/sensenova |
+| Ming-Image 0.2 Design (inclusionAI) | MIT | https://huggingface.co/Comfy-Org/Ming-Image |
+| MOSS-SoundEffect v2.0 (OpenMOSS) | Apache 2.0 | https://huggingface.co/OpenMOSS-Team/MOSS-SoundEffect-v2.0 |
+| Kandinsky ImageSR 2.0 et Kandinsky 6.0 VSR 2.0 (Kandinsky Lab), avec leurs extensions ComfyUI | MIT | https://huggingface.co/kandinskylab |
+| Ternary Bonsai 2.5 27B (Prism ML) | Apache 2.0 | https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF |
 | ACE-Step 1.5 Turbo et 1.5 XL Turbo, musique | MIT (ACE-Step), fichiers ComfyUI publiés sous Apache 2.0 par Comfy-Org | https://huggingface.co/Comfy-Org/ACE-Step-1.5 |
 
 ## Mentions demandées par certaines licences
