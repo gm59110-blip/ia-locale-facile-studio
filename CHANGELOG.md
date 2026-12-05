@@ -5,6 +5,46 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.0 (5 décembre 2026)
+
+### Nouvel onglet Modèles : le catalogue IA Locale Facile
+- **Catalogue repensé** : recherche, filtre par configuration (toutes, compatible avec ma carte, 6 à 24 Go et plus) et
+  six catégories repliables avec leur nombre de modèles : images, vidéos, musique et sons, assistant IA, checkpoints
+  SDXL / SD 1.5 et outils. Une ligne par modèle : taille, mémoire vidéo minimale, Gratuit / Premium / Installé.
+- **IA Match** : chaque modèle et chaque version indique s'il est compatible avec ton PC, juste, ou trop lourd. Le
+  calcul se fait sur ton PC, rien n'est envoyé.
+- **Mini-fiche au clic** : résumé, points forts, limites, vitesse, réglages conseillés, choix de la version, licence
+  et page officielle, avec Installer, Débloquer avec Premium ou Ajout manuel. Emplacements « Meilleurs partages » et
+  bouton « Voir la page du modèle » préparés pour les pages du site.
+
+### Installer un modèle depuis le site
+- **Liens « Installer dans Studio »** sur ia-locale-facile.fr : un clic ouvre la fiche du modèle dans l'appli (appli
+  ouverte ou fermée). Rien n'est téléchargé sans ton clic sur « Installer ». Les liens s'activent ou se retirent dans
+  Réglages > Comptes.
+- **Catalogue en ligne signé** : de nouveaux modèles peuvent arriver sans attendre une nouvelle version de l'appli.
+  Le catalogue est vérifié par une signature numérique avant d'être lu. Seuls des fichiers .safetensors et .gguf
+  hébergés sur Hugging Face ou GitHub sont acceptés, avec une empreinte SHA-256 contrôlée au téléchargement. Un modèle
+  intégré à l'appli n'est jamais remplacé. Lecture au démarrage au plus une fois par jour, et bouton « Actualiser le
+  catalogue » ; hors ligne, l'appli garde son catalogue et le dernier catalogue valide reçu.
+- Bouton « Proposer mon modèle » pour suggérer un modèle au catalogue.
+
+### FLUX.3 Klein
+- **Réécriture officielle du prompt** (option des réglages avancés, désactivée par défaut) : le modèle publié par
+  Black Forest Labs réécrit ton texte avant la création, avec les réglages de leur workflow officiel. À télécharger
+  dans Modèles > Outils, en trois versions (int8, w4a8, bf16) ; environ 10 Go de mémoire vidéo en plus.
+- FLUX.3 Klein Base : 50 étapes et guidage 3,5 par défaut, comme le conseille Black Forest Labs.
+
+### Transparence (règlement européen sur l'IA, article 50)
+- **Les sons créés sont marqués comme générés par IA** : métadonnées signées lisibles par machine dans les fichiers
+  WAV, FLAC et MP3 (type de source IPTC « trainedAlgorithmicMedia »), conservées dans la copie MP3. Pas de filigrane
+  dans le son. Réglages > Vérifier un fichier lit maintenant aussi les sons. Un message prévient si une création n'a
+  pas pu être marquée.
+
+### Aussi dans cette version
+- Tout le contenu de la 1.2.2 (onglet Comptes en édition gratuite, lien vers la politique de confidentialité,
+  notice de Black Forest Labs).
+- Traductions anglaises du nouvel onglet Modèles.
+
 ## 1.2.2 (5 décembre 2026)
 
 - **Réglages > Comptes est visible dans l'édition gratuite**, pour coller le jeton Hugging Face qu'exige FLUX.3 Klein.
