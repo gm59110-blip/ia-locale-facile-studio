@@ -5,6 +5,13 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.2.2 (5 décembre 2026)
+
+- **Réglages > Comptes est visible dans l'édition gratuite**, pour coller le jeton Hugging Face qu'exige FLUX.3 Klein.
+  La clé Civitai reste réservée à l'édition Premium.
+- Lien vers la politique de confidentialité du site (Réglages, rubrique « À propos »).
+- Notice d'attribution de Black Forest Labs pour FLUX.3 Klein ajoutée aux licences tierces.
+
 ## 1.2.1 (5 décembre 2026)
 
 ### Édition Premium : ouverture de la vente

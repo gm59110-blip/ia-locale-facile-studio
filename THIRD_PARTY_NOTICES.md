@@ -85,9 +85,11 @@ L'application ne contient pas ces modèles : elle les télécharge sur demande d
   licence impose un filtrage du contenu : l'application vérifie chaque image créée avec ce modèle à l'aide du détecteur
   Falconsai (nsfw_image_detection), même quand les contenus 18+ sont activés. Les fichiers sont téléchargés avec le
   compte Hugging Face de l'utilisateur, après qu'il a accepté la licence sur la page officielle.
-  L'application ne contient ni ne redistribue aucun fichier de FLUX.3 Klein, ni sa notice d'attribution : le fichier
-  NOTICE.md de Black Forest Labs se lit sur la page officielle
-  (https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy), où l'utilisateur l'accepte avec la licence.
+  L'application ne contient ni ne redistribue aucun fichier de FLUX.3 Klein.
+  Notice d'attribution de Black Forest Labs (NOTICE.md, reproduite telle quelle) :
+
+  > This FLUX Model is licensed by Black Forest Labs Inc. under the FLUX Kommunity License. Copyright Black Forest Labs Inc. IN NO EVENT SHALL BLACK FOREST LABS INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH USE OF THIS MODEL.
+
 - **Playground v2.5** : Playground v2.5 is licensed under the Playground v2.5 Community License.
 - **SDXL Turbo** et **Stable Audio** (Stability AI Community License, https://stability.ai/community-license) : l'application
   ne les télécharge plus. Chacun peut les ajouter lui-même (installation manuelle), après inscription auprès de Stability AI.
