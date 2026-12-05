@@ -14,6 +14,7 @@ L'application ne se connecte que dans ces cas, à ta demande :
 | Recherche de modèles (édition Premium) | huggingface.co, civitai.com | Les mots recherchés, et ta clé Civitai si tu l'as enregistrée |
 | Achat de l'édition Premium | paypal.com, serveur de licences de l'éditeur | Le code de ton PC (un identifiant haché, sans donnée personnelle), pour créer ta clé |
 | Vérification des mises à jour | github.com | La demande de la dernière version |
+| Catalogue des modèles (au démarrage, au plus une fois par jour, et bouton « Actualiser le catalogue ») | raw.githubusercontent.com | La demande du fichier du catalogue, rien d'autre |
 
 Une fois reçue, la clé Premium est vérifiée sur ton PC, sans connexion.
 
