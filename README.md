@@ -95,15 +95,15 @@ Les fois suivantes, `Demarrer.cmd` ouvre l'application en quelques secondes, **m
 
 | | Gratuite | Premium |
 |---|---|---|
-| **Prix** | Gratuite, sans limite de durée | **Bientôt disponible** : 19,99 € en prix de lancement, puis 29,99 €. Paiement unique, sans abonnement |
+| **Prix** | Gratuite, sans limite de durée | 19,99 € jusqu'au 4 janvier 2027 (prix de lancement), ensuite 29,99 €. Paiement unique, sans abonnement |
 | **Images** | FLUX.2 Klein 4B, Qwen-Image et Qwen-Image-Edit, SenseNova U1.6, Stable Diffusion 1.5, SDXL | tous les modèles du catalogue (Z-Image Turbo, Ming-Image, FLUX.1 schnell, FLUX.2 Klein Base…) |
 | **Vidéos** | Wan 2.2 (5B) | les autres modèles vidéo du catalogue (Wan 2.2 14B, LTX-2.5…) et « Copier un mouvement » (Wan Animate 2) |
 | **Modèles** | catalogue gratuit | recherche sur Hugging Face et Civitai, installation manuelle, import, dossiers de modèles existants |
 | **Fonctions** | création, retouche, traduction du prompt, chat, bibliothèque | LoRA, séries d'images, atelier LoRA, assistant de code et applis Android, accès depuis le téléphone, options administrateur |
 
 **L'édition gratuite est la version d'essai** : même moteur, même installation, même interface. Si elle fonctionne sur
-ton PC, l'édition Premium y fonctionnera aussi. L'édition Premium s'achètera directement dans l'application
-(Réglages > Licence) et s'installera toute seule après le paiement.
+ton PC, l'édition Premium y fonctionnera aussi. L'édition Premium s'achète directement dans l'application
+(Réglages > Licence) et s'installe toute seule après le paiement. Conditions générales de vente : https://www.ia-locale-facile.fr/cgv
 
 ## Modèles et licences
 

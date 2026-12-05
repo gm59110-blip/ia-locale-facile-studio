@@ -5,6 +5,49 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.2.1 (5 décembre 2026)
+
+### Édition Premium : ouverture de la vente
+- **L'édition Premium s'achète depuis l'application** (Réglages > Licence) : 19,99 € en prix de lancement, paiement
+  unique par PayPal, licence sans abonnement et sans limite de durée pour un PC. La clé et les fonctions Premium
+  s'installent toutes seules après le paiement.
+- Bouton « Commander et payer » et lien vers les conditions générales de vente avant le paiement.
+
+### Atelier LoRA (Premium)
+- **L'entraînement SDXL et SD 1.5 est de retour** : un nouvel entraîneur suit la méthode éprouvée de kohya et remplace
+  celui du moteur, qui dégradait les images. Environ 1,1 s par étape en 1024 px sur une carte de 12 Go, et 7 Go de
+  mémoire vidéo au maximum. Les LoRA sont enregistrés au format kohya, lisible aussi par Forge, A1111 et les autres
+  outils. Ce module est distribué sous licence GPL-3.0.
+
+### Nouveaux modèles dans l'édition gratuite (pas encore essayés par l'éditeur : marqués « Non essayé » dans l'appli)
+- **FLUX.3 Klein passe dans l'édition gratuite**, avec les fichiers officiels de Black Forest Labs pour ComfyUI
+  (6 versions : distillé et Base, en int8, NVFP4 et BF16). Ces fichiers demandent un compte Hugging Face : accepte la
+  licence sur la page du modèle, puis colle ton jeton d'accès dans Réglages > Comptes. Le filtre de contenu vérifie
+  chaque image, comme le demande sa licence (FLUX Kommunity License).
+- **Catalogue SDXL élargi** : SDXL-Lightning 4 et 8 étapes, SDXL Refiner 1.0, SSD-1B, Segmind Vega, Proteus V0.5,
+  Juggernaut XL v9, CyberRealistic XL V10, RealVisXL V4.0 Lightning, Animagine XL 3.1 et Playground v2.5, chacun avec
+  les réglages conseillés par son auteur, plus le VAE SDXL fp16 fix et le LoRA d'accélération LCM-LoRA SDXL.
+- **DreamShaper XL Turbo** passe dans l'édition gratuite.
+
+### Licences
+- **SDXL Turbo** n'est plus téléchargé par l'application (licence Stability AI Community, qui demande une inscription) :
+  ajout manuel seulement.
+- Licences affichées corrigées : Real-ESRGAN (BSD-3-Clause), Kandinsky ImageSR 2.0 et 6.0 VSR (MIT), ControlNet SD 1.5
+  (OpenRAIL, d'après lllyasviel/ControlNet-v1-1), Détecteur de contenu (Apache 2.0, d'après Falconsai). La licence de
+  chaque checkpoint et de chaque outil est affichée avec un lien vers sa page officielle, et les modèles pas encore
+  essayés portent la mention « Non essayé ».
+- Méthodes d'échantillonnage DPM++ SDE et DPM++ 3M SDE ajoutées pour les modèles qui les conseillent.
+
+### Corrections
+- La fenêtre et la barre des tâches affichent l'icône de l'application au lieu de celle de Python, et l'épinglage
+  relance bien l'application.
+- Un checkpoint choisi depuis le disque reprend les réglages conseillés de sa fiche du catalogue.
+
+### Documents
+- Conditions générales de vente, licence d'utilisation et liste des composants tiers mises à jour (licences de tous
+  les modèles proposés, règles d'usage OpenRAIL et Stability AI). Licence d'utilisation, article 4 : règle générale sur
+  les usages interdits des modèles, et règles propres à Krea 2, FLUX.3 Klein, Playground v2.5 et gpt-oss.
+
 ## 1.2.0 (1er décembre 2026)
 
 ### Nouveaux modèles dans l'édition gratuite
