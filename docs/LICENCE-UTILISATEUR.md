@@ -22,6 +22,12 @@ L'application télécharge et pilote des logiciels distincts, chacun sous sa pro
 `THIRD_PARTY_NOTICES.md`. Le moteur ComfyUI est un logiciel libre sous licence GPL-3.0 : cette licence-ci ne restreint
 aucun des droits que la GPL te donne sur ComfyUI, dont le code source est disponible sur le site de ses auteurs.
 
+Le module d'entraînement de LoRA du pack Premium (`app/lora_trainer.py`) fonctionne avec le code de ComfyUI dans le même
+programme : ce seul fichier est distribué sous licence GPL-3.0 (https://www.gnu.org/licenses/gpl-3.0.html), et son code
+source est le fichier lui-même. Les restrictions de l'article 2 ne s'appliquent pas à ce fichier : tu peux l'étudier,
+le modifier et le redistribuer selon les termes de la GPL-3.0. Elles s'appliquent au reste de l'application et à la clé
+Premium.
+
 ## 4. Modèles d'intelligence artificielle
 
 L'application ne contient aucun modèle. Elle propose des liens de téléchargement vers les sites de leurs auteurs.
@@ -33,6 +39,38 @@ L'application ne contient aucun modèle. Elle propose des liens de téléchargem
 - Pour le modèle LTX-2.x, tu t'engages en particulier à respecter les usages interdits de sa licence (annexe A de la
   « LTX-2.x Community License Agreement ») et à ne pas retirer les marquages de provenance. Le texte complet est sur la
   page officielle du modèle.
+- Pour SDXL Turbo et les modèles audio de Stability AI (ajout manuel seulement), la « Stability AI Community License »
+  s'applique : usage commercial gratuit tant que ton chiffre d'affaires annuel reste sous 1 million de dollars, au-delà
+  une licence « Enterprise » de Stability AI est nécessaire.
+- Pour le modèle de langue Inkling 2 Mini, tu t'engages à respecter la politique d'usage acceptable de son éditeur,
+  Thinking Machines Lab (« Model Acceptable Use Policy », https://thinkingmachines.ai/model-acceptable-use-policy/),
+  en plus de sa licence Apache 2.0.
+
+**Règle générale.** Les usages interdits figurant dans la licence d'un modèle s'appliquent à toi comme s'ils étaient
+écrits dans cette licence. Le lien vers chaque licence est affiché dans la fiche du modèle.
+
+**Modèles sous licence OpenRAIL** (Stable Diffusion 1.5, SDXL et ses dérivés : RealVisXL, Juggernaut, Animagine,
+Illustrious, SDXL-Lightning…). Tu t'engages à respecter les restrictions d'usage de leur annexe. Elles interdisent
+notamment : enfreindre la loi ; exploiter ou nuire à des mineurs ; produire des informations fausses dans le but de
+nuire ; diffuser des données personnelles pour nuire ; diffamer ou harceler ; discriminer ; fournir des avis médicaux ;
+décider automatiquement de questions juridiques ou de droits des personnes. Si tu partages un tel modèle ou un modèle
+dérivé, tu dois transmettre les mêmes restrictions.
+
+**Krea 2.** Usage commercial permis seulement si ton chiffre d'affaires annuel est inférieur à 1 million de dollars. Le
+filtre de contenu de l'application reste actif pour ce modèle et ne peut pas être désactivé.
+
+**FLUX.3 Klein.** FLUX Kommunity License : usage commercial des images seulement si ton chiffre d'affaires annuel,
+affiliés compris, est inférieur à 5 millions de dollars. Le filtre de contenu reste actif pour ce modèle.
+
+**Playground v2.5.** Une licence de Playground est nécessaire si ton activité principale est la génération d'images et
+dépasse 1 million d'utilisateurs par mois. Usages interdits de son annexe A, dont la justice, le maintien de l'ordre et
+l'immigration.
+
+**gpt-oss (OpenAI).** Tu t'engages à respecter la politique d'usage d'OpenAI pour ces modèles, en plus de leur licence
+Apache 2.0.
+
+**Modèles que tu ajoutes toi-même.** Tu es seul responsable du respect de leur licence, y compris les interdictions
+d'usage commercial et de certains pays.
 
 ## 5. Usages interdits
 
@@ -49,8 +87,9 @@ une création pour authentique.
 
 ## 7. Garantie et responsabilité
 
-L'application est fournie en l'état, sans obligation de mise à jour ni d'assistance (voir les conditions
-générales de vente). Les résultats dépendent de modèles tiers et de ton matériel. Dans les limites
+L'application est fournie telle qu'elle est à la date de son téléchargement ou de l'achat, sans promesse de nouvelles
+fonctions ni d'assistance personnalisée. Pour l'édition Premium, les mises à jour nécessaires à sa conformité, dont les
+corrections de sécurité, sont fournies dans les conditions des conditions générales de vente. Les résultats dépendent de modèles tiers et de ton matériel. Dans les limites
 permises par la loi, l'éditeur n'est pas responsable des créations que tu produis ni de l'usage que tu en fais. Les
 droits que la loi donne aux consommateurs (garanties légales) ne sont pas limités par cette licence.
 
