@@ -5,6 +5,27 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.1 (6 décembre 2026)
+
+### Concours d'images IA spécial Noël
+- **5 licences Premium à gagner** : crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit) et partage-la
+  sur le site avant le 24 décembre 2026 à minuit. Bannière dans l'onglet Créer, avec le lien vers le règlement.
+- **Les gagnants passent en Premium tout seuls** : l'édition gratuite vérifie au démarrage, puis toutes les 6 heures,
+  si une licence attend ce PC (achat terminé ou licence offerte), l'active et installe le pack Premium. Seul le code
+  du PC est envoyé, comme lors d'un achat.
+
+### Partager ses créations sur le site
+- **Partager sur le site** (bouton sur chaque image faite avec un modèle du catalogue) : l'image d'origine, marquée
+  « générée par IA », part sur la fiche du modèle avec ses réglages, la carte graphique et le temps de calcul.
+  Un pseudo est demandé la première fois (Réglages > Comptes) ; chaque partage est vérifié par IA Locale Facile avant
+  d'être visible. Rien ne part sans ton clic sur « Envoyer ».
+- **Recréer dans Studio** : sur le site, le bouton d'une image partagée ouvre l'appli avec son prompt et ses réglages
+  (lien ialf://recreer), prêts à relancer.
+
+### Aussi dans cette version
+- Fiche ACE-Step 1.5 XL Turbo : mention d'estimation retirée.
+- Corrections mineures de l'affichage du partage.
+
 ## 1.3.0 (5 décembre 2026)
 
 ### Nouvel onglet Modèles : le catalogue IA Locale Facile

@@ -17,6 +17,12 @@
 
 ![L'écran Créer : l'image apparaît en grand au-dessus du prompt](images/creer.jpg)
 
+## 🎄 Concours de Noël 2026 : 5 licences Premium à gagner
+
+<p align="center"><a href="https://www.ia-locale-facile.fr/concours-noel?utm_source=github&utm_medium=readme&utm_campaign=concours-noel"><img src="images/concours-noel.webp" width="640" alt="Concours d'image IA spécial Noël : 5 licences Premium à gagner"></a></p>
+
+Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-la sur le site avec le bouton « Partager sur le site » avant le **24 décembre 2026 à minuit**, et tente ta chance : 5 gagnants tirés au sort passent en Premium automatiquement avant le 28 décembre. [Lire le règlement du concours](https://www.ia-locale-facile.fr/concours-noel?utm_source=github&utm_medium=readme&utm_campaign=concours-noel)
+
 ## Pourquoi IA Locale Facile Studio ?
 
 - **Tout reste chez toi.** Tes prompts, tes images et tes conversations ne quittent jamais ton PC. Une fois les modèles
