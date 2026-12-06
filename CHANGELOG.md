@@ -5,6 +5,15 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.2 (6 décembre 2026)
+
+### Partager sur le site
+- **Checkpoints choisis depuis le disque** : une création faite avec un checkpoint de « Déjà sur ton disque » se partage
+  maintenant sur la fiche du modèle quand ce fichier est exactement celui d'un modèle du catalogue (même nom de fichier,
+  même taille). Concerne notamment Animagine XL, Illustrious XL, les variantes SDXL (Juggernaut XL, RealVisXL, DreamShaper XL,
+  Playground, Proteus, SSD-1B, Segmind Vega...) et SDXL Base, Refiner et Lightning. Rien n'est deviné d'après un nom approchant :
+  un fichier différent reste non partageable. Les créations déjà faites avec ces fichiers en profitent aussi.
+
 ## 1.3.1 (6 décembre 2026)
 
 ### Concours d'images IA spécial Noël
