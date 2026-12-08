@@ -5,6 +5,19 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.3 (7 décembre 2026)
+
+### Premium
+- **Pack Premium réessayé tout seul** : si le téléchargement des fonctions Premium échoue juste après l'activation de la
+  licence, l'appli réessaie automatiquement toutes les 15 minutes, sans redemander la licence. Le message de bienvenue ne dit
+  plus « tout est débloqué » tant que le pack n'est pas installé.
+
+### Sécurité et confidentialité
+- **Téléphone** : un appareil inutilisé depuis 60 jours doit de nouveau saisir le code PIN.
+- **Concours de Noël** : la fin du concours est calculée à l'heure de Paris, quel que soit le fuseau du PC.
+- **Politique de confidentialité** réécrite : vérification de licence, pseudo et partages envoyés au site, modération,
+  concours, suppression de ses données, accès depuis le téléphone.
+
 ## 1.3.2 (6 décembre 2026)
 
 ### Partager sur le site
