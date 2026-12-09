@@ -20,8 +20,8 @@ h2{margin:4px 0 0;font-size:22px;font-style:italic;font-weight:800;letter-spacin
 .st b{display:block;font-size:22px;font-style:italic;font-weight:800;font-variant-numeric:tabular-nums}.st b small{font-size:13px;font-weight:600;color:var(--mute)}
 .st span{font-size:11.5px;color:var(--mute)}
 .pulse{position:relative;margin-top:12px}
-.bars{display:flex;align-items:flex-end;gap:2px;height:38px}
-.bars i{flex:1;min-width:2px;border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--g2),var(--g1));opacity:.9}.bars i.z{background:rgba(120,150,210,.12);height:3px!important}
+.bars{display:flex;align-items:flex-end;justify-content:space-between;gap:2px;height:38px}
+.bars i{flex:1;min-width:2px;max-width:18px;border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--g2),var(--g1));opacity:.9}.bars i.z{background:rgba(120,150,210,.12);height:3px!important}
 .pulse .lg{display:flex;justify-content:space-between;font-size:11px;color:var(--faint);margin-top:4px}
 h3{position:relative;display:flex;align-items:baseline;gap:10px;margin:22px 0 10px;font-size:16px;font-style:italic;font-weight:800}
 h3 em{font-style:normal;font-weight:400;font-size:12.5px;color:var(--faint)}
@@ -87,7 +87,7 @@ function lanes(){
  return ls.map(l=>`<div class="lane${l.nbMesures<5?" lo":""}"><div class="who"><b>${esc(l.carte)}</b><span>${l.vramGo?Math.round(l.vramGo)+" Go":""}${l.variante?" · "+esc(l.variante):""}</span></div><div class="trk"><div class="str" style="width:calc(${Math.max(6,Math.round(78*(l.imagesParMinute||0)/fast))}% )"></div><span class="tv">${fr(l.medianeS)} s</span></div><div class="meta"><span><b>${fr(l.imagesParMinute)}</b> img/min</span>${l.etapes?`<span><b>${l.etapes}</b> étapes${l.sParEtape?" · "+fr(l.sParEtape,2)+" s/étape":""}</span>`:""}${l.maxS>l.minS?`<span>de ${fr(l.minS)} à ${fr(l.maxS)} s</span>`:""}<span class="rel ${REL[l.fiabilite]||"bad"}">${esc(l.fiabilite)}</span><span>${l.nbMesures} mesure${l.nbMesures>1?"s":""} · ${l.nbPc} PC</span></div></div>`).join("");
 }
 function pulse(j){
- const ks=Object.keys(j||{}).sort();if(ks.length<2)return"";
+ const ks=Object.keys(j||{}).sort();if(ks.length<5)return"";
  const start=new Date(ks[0]),end=new Date(ks[ks.length-1]),days=[];
  for(let d=new Date(start);d<=end&&days.length<120;d.setUTCDate(d.getUTCDate()+1))days.push(d.toISOString().slice(0,10));
  const mx=Math.max(...days.map(d=>j[d]||0),1);
