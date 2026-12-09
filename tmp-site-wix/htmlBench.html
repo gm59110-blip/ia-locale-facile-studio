@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--ink:#eef2fb;--mute:#9aaad0;--faint:#64739a;--navy:#0b1220;--line:rgba(120,150,210,.22);--g1:#4f7fd8;--g2:#25d0e6;--violet:#7b4dff;--ok:#5fe0a0;--warn:#ffc966;--bad:#ff8a7a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:transparent;color:var(--ink);font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif}
+body{height:100vh;overflow:auto;scrollbar-width:thin;scrollbar-color:#2a3b63 transparent}
+.wrap{position:relative;border-radius:18px;padding:20px 20px 16px;background:radial-gradient(120% 70% at 100% 0%,rgba(37,208,230,.10),transparent 60%),radial-gradient(90% 60% at 0% 100%,rgba(123,77,255,.10),transparent 60%),#0d1526;border:1px solid var(--line);overflow:hidden}
+.wrap::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,150,210,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(120,150,210,.05) 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(180deg,#000,transparent 55%);pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.kick{font-size:11px;letter-spacing:.22em;font-weight:700;color:var(--g2);display:flex;align-items:center;gap:8px}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--g2);box-shadow:0 0 0 0 rgba(37,208,230,.6);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px rgba(37,208,230,0)}100%{box-shadow:0 0 0 0 rgba(37,208,230,0)}}
+h2{margin:4px 0 0;font-size:22px;font-style:italic;font-weight:800;letter-spacing:-.01em}
+.pill{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:12px;color:var(--mute);background:rgba(255,255,255,.03);white-space:nowrap}
+.hero{position:relative;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:end;margin-top:16px}
+.big{font-size:64px;line-height:.9;font-weight:900;font-style:italic;letter-spacing:-.03em;background:linear-gradient(95deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;padding-right:6px}
+.hero p{margin:0 0 4px;font-size:15px;color:var(--mute);max-width:330px}.hero p b{color:var(--ink)}
+.stats{position:relative;display:flex;margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.st{flex:1;padding:10px 12px;border-right:1px solid var(--line)}.st:last-child{border-right:0}
+.st b{display:block;font-size:22px;font-style:italic;font-weight:800;font-variant-numeric:tabular-nums}.st b small{font-size:13px;font-weight:600;color:var(--mute)}
+.st span{font-size:11.5px;color:var(--mute)}
+.pulse{position:relative;margin-top:12px}
+.bars{display:flex;align-items:flex-end;gap:2px;height:38px}
+.bars i{flex:1;min-width:2px;border-radius:2px 2px 0 0;background:linear-gradient(180deg,var(--g2),var(--g1));opacity:.9}.bars i.z{background:rgba(120,150,210,.12);height:3px!important}
+.pulse .lg{display:flex;justify-content:space-between;font-size:11px;color:var(--faint);margin-top:4px}
+h3{position:relative;display:flex;align-items:baseline;gap:10px;margin:22px 0 10px;font-size:16px;font-style:italic;font-weight:800}
+h3 em{font-style:normal;font-weight:400;font-size:12.5px;color:var(--faint)}
+h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.rig{position:relative;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.gpu{position:relative;border-radius:14px;padding:12px;background:linear-gradient(160deg,#16213a,#0f182b);border:1px solid var(--line);overflow:hidden}
+.gpu::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--g1),var(--g2));opacity:var(--o,.5)}
+.pcb{position:relative;height:46px;border-radius:8px;background:linear-gradient(180deg,#1c2945,#141e33);border:1px solid rgba(120,150,210,.18);display:flex;align-items:center;gap:8px;padding:0 8px;margin-bottom:10px}
+.fan{width:34px;height:34px;border-radius:50%;background:repeating-conic-gradient(from 0deg,#2b3d66 0 22deg,#18233c 22deg 45deg);border:2px solid #2f4677;box-shadow:inset 0 0 0 5px #121b2e}
+.fan.s{animation:r 3s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+.vram{margin-left:auto;display:grid;grid-template-columns:repeat(8,6px);gap:2px}
+.vram i{width:6px;height:6px;border-radius:1px;background:rgba(120,150,210,.18)}.vram i.on{background:var(--g2);box-shadow:0 0 4px rgba(37,208,230,.6)}
+.gn{font-weight:800;font-size:14.5px}.gv{font-size:12px;color:var(--mute)}
+.gx{display:flex;justify-content:space-between;align-items:flex-end;margin-top:8px}
+.gx .t{font-size:22px;font-weight:900;font-style:italic;font-variant-numeric:tabular-nums}.gx .t small{font-size:12px;font-weight:600;color:var(--mute);font-style:normal}
+.gx .c{text-align:right;font-size:12px;color:var(--mute)}.gx .c b{display:block;font-size:15px;color:var(--ink)}
+.tabs{position:relative;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tabs button{font:inherit;font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--mute);cursor:pointer}
+.tabs button[aria-pressed=true]{background:linear-gradient(95deg,var(--g1),#3aa6e6);border-color:transparent;color:#fff;font-weight:700}
+.lane{position:relative;display:grid;grid-template-columns:minmax(150px,210px) 1fr;gap:6px 14px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line)}
+.lane:last-child{border-bottom:0}
+.who b{display:block;font-size:14.5px}.who span{font-size:12px;color:var(--mute)}
+.trk{position:relative;height:28px;border-radius:6px;background:repeating-linear-gradient(90deg,rgba(120,150,210,.07) 0 1px,transparent 1px 10%)}
+.str{position:absolute;left:0;top:7px;height:14px;border-radius:7px;background:linear-gradient(90deg,rgba(79,127,216,.15),var(--g1) 55%,var(--g2));box-shadow:0 0 14px rgba(37,208,230,.35)}
+.str::after{content:"";position:absolute;right:-3px;top:-3px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle,#fff 0 3px,var(--g2) 4px,rgba(37,208,230,0) 10px)}
+.lane.lo .str{opacity:.55}
+.tv{position:absolute;right:0;top:0;line-height:28px;font-size:20px;font-weight:900;font-style:italic;font-variant-numeric:tabular-nums;text-shadow:0 1px 8px #0d1526}
+.meta{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute)}
+.meta b{color:var(--ink);font-weight:600}
+.rel{display:inline-flex;align-items:center;gap:5px}.rel::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.chips{position:relative;display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12.5px;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}.chip b{color:var(--ink)}
+.em{position:relative;color:var(--mute);line-height:1.6}
+.ft{position:relative;margin-top:16px;padding-top:10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--faint);line-height:1.55}.ft a{color:var(--g2)}
+@media(max-width:600px){
+ .wrap{padding:16px 13px 13px}
+ .hero{grid-template-columns:1fr;gap:6px}.big{font-size:54px}
+ .stats{flex-wrap:wrap}.st{flex:1 1 50%;border-bottom:1px solid var(--line)}.st:nth-child(2){border-right:0}
+ .lane{grid-template-columns:1fr}.meta{grid-column:1}
+ .rig{grid-template-columns:1fr}h3{flex-wrap:wrap}h3 em{flex-basis:100%;order:3}h3::after{display:none}
+}
+</style></head><body>
+<div class="wrap">
+<div class="top"><div><div class="kick"><i></i>BANC D'ESSAI STUDIO</div><h2>Benchmarks réels</h2></div><span class="pill" id="live">Données envoyées par Studio</span></div>
+<div id="out"></div>
+<div class="ft">Ces chiffres ne sortent pas d'une fiche constructeur : chaque création partagée depuis IA Locale Facile Studio envoie automatiquement son temps de calcul, sa carte graphique, sa résolution et son nombre d'étapes. On ne compare qu'à qualité égale (rapide ≈0,6 Mpx, standard ≈1 Mpx, haute ≈2 Mpx), on garde la médiane et on écarte la première génération, qui compte le chargement du modèle. Fiabilité : indicatif = 1 mesure, à confirmer = 2 à 4, fiable = 5 et plus, confirmé = 5 et plus sur au moins 2 PC. Rien n'est estimé. <a href="https://www.ia-locale-facile.fr/ma-carte" target="_top">Quel modèle pour ta carte ?</a></div>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fr=(x,d=1)=>Number(x).toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const nb=x=>Number(x).toLocaleString("fr-FR");
+const NOM={sd15:"SD 1.5 natif",rapide:"Rapide ≈0,6 Mpx",standard:"Standard ≈1 Mpx",haute:"Haute ≈2 Mpx","tres-haute":"Très haute"};
+const COURT={sd15:"SD 1.5",rapide:"rapide",standard:"standard",haute:"haute","tres-haute":"très haute"};
+const ORD=["standard","haute","rapide","sd15","tres-haute"];
+const REL={"confirmé":"ok","fiable":"ok","à confirmer":"warn","indicatif":"bad"};
+const jour=d=>new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});
+let L=[],A=null,NOMM="ce modèle",cur=null;
+function lanes(){
+ const ls=L.filter(l=>l.classe===cur).sort((a,b)=>a.medianeS-b.medianeS);
+ const fast=Math.max(...ls.map(l=>l.imagesParMinute||0),.1);
+ return ls.map(l=>`<div class="lane${l.nbMesures<5?" lo":""}"><div class="who"><b>${esc(l.carte)}</b><span>${l.vramGo?Math.round(l.vramGo)+" Go":""}${l.variante?" · "+esc(l.variante):""}</span></div><div class="trk"><div class="str" style="width:calc(${Math.max(6,Math.round(78*(l.imagesParMinute||0)/fast))}% )"></div><span class="tv">${fr(l.medianeS)} s</span></div><div class="meta"><span><b>${fr(l.imagesParMinute)}</b> img/min</span>${l.etapes?`<span><b>${l.etapes}</b> étapes${l.sParEtape?" · "+fr(l.sParEtape,2)+" s/étape":""}</span>`:""}${l.maxS>l.minS?`<span>de ${fr(l.minS)} à ${fr(l.maxS)} s</span>`:""}<span class="rel ${REL[l.fiabilite]||"bad"}">${esc(l.fiabilite)}</span><span>${l.nbMesures} mesure${l.nbMesures>1?"s":""} · ${l.nbPc} PC</span></div></div>`).join("");
+}
+function pulse(j){
+ const ks=Object.keys(j||{}).sort();if(ks.length<2)return"";
+ const start=new Date(ks[0]),end=new Date(ks[ks.length-1]),days=[];
+ for(let d=new Date(start);d<=end&&days.length<120;d.setUTCDate(d.getUTCDate()+1))days.push(d.toISOString().slice(0,10));
+ const mx=Math.max(...days.map(d=>j[d]||0),1);
+ return `<div class="pulse"><div class="bars">${days.map(d=>j[d]?`<i style="height:${Math.max(10,Math.round(100*j[d]/mx))}%" title="${d} : ${j[d]}"></i>`:`<i class="z"></i>`).join("")}</div><div class="lg"><span>${jour(ks[0])}</span><span>partages par jour</span><span>${jour(ks[ks.length-1])}</span></div></div>`;
+}
+function render(){
+ const cartes=A&&A.cartes?A.cartes:[...new Set(L.map(l=>l.carte))].map(c=>({c,v:Math.round((L.find(l=>l.carte===c)||{}).vramGo||0)||null,n:L.filter(l=>l.carte===c).reduce((s,l)=>s+l.nbMesures,0)}));
+ const nMes=L.reduce((s,l)=>s+l.nbMesures,0),total=A?A.n:nMes;
+ const std=L.filter(l=>l.classe==="standard").sort((a,b)=>a.medianeS-b.medianeS)[0],best=std||L.slice().sort((a,b)=>a.medianeS-b.medianeS)[0];
+ if(A&&A.dernier)$("#live").textContent="Dernier partage le "+jour(A.dernier);
+ let h=`<div class="hero"><div class="big">${nb(total)}</div><p><b>créations ${A&&(A.medias||{}).video?"":"d'images "}faites avec ${esc(NOMM)}</b> et partagées depuis Studio${A&&A.premier?", depuis le "+jour(A.premier):""}.</p></div>`;
+ const sts=[];
+ if(cartes.length)sts.push(`<b>${cartes.length}</b><span>carte${cartes.length>1?"s":""} NVIDIA testée${cartes.length>1?"s":""}</span>`);
+ if(A&&A.pc)sts.push(`<b>${A.pc}</b><span>PC différent${A.pc>1?"s":""}</span>`);
+ if(nMes)sts.push(`<b>${nb(nMes)}</b><span>temps retenus${A&&A.exclues?" ("+A.exclues+" écartés)":""}</span>`);
+ if(best)sts.push(`<b>${fr(best.medianeS)}<small> s</small></b><span>record en ${COURT[best.classe]}</span>`);
+ if(sts.length)h+=`<div class="stats">${sts.map(x=>`<div class="st">${x}</div>`).join("")}</div>`;
+ h+=pulse(A&&A.jours);
+ if(cartes.length){
+  const mx=Math.max(...cartes.map(c=>c.n),1);
+  h+=`<h3>Les cartes passées au banc <em>${cartes.length} config${cartes.length>1?"s":""}</em></h3><div class="rig">`+cartes.map(c=>{
+   const t=L.filter(l=>l.carte===c.c).sort((a,b)=>(a.classe==="standard"?0:1)-(b.classe==="standard"?0:1)||a.medianeS-b.medianeS)[0];
+   const v=c.v||0,cells=Math.min(24,Math.max(8,Math.ceil(v/8)*8));
+   return `<div class="gpu" style="--o:${(.25+.75*c.n/mx).toFixed(2)}"><div class="pcb"><span class="fan${c.n===mx?" s":""}"></span><span class="fan"></span><span class="vram" title="${v} Go de VRAM">${Array.from({length:cells},(_,i)=>`<i class="${i<v?"on":""}"></i>`).join("")}</span></div><div class="gn">${esc(c.c)}</div>${v?`<div class="gv">${v} Go de VRAM</div>`:""}<div class="gx"><div class="t">${t?fr(t.medianeS)+"<small> s · "+COURT[t.classe]+"</small>":""}</div><div class="c"><b>${nb(c.n)}</b>partage${c.n>1?"s":""}</div></div></div>`}).join("")+`</div>`;
+ }
+ if(L.length){
+  const cls=ORD.filter(c=>L.some(l=>l.classe===c));if(!cls.includes(cur))cur=cls[0];
+  h+=`<h3>La course au temps par image <em>à qualité égale, la plus longue traînée va le plus vite</em></h3><div class="tabs" id="tabs">${cls.map(c=>`<button data-c="${c}" aria-pressed="${c===cur}">${NOM[c]}</button>`).join("")}</div><div id="lanes">${lanes()}</div>`;
+ }
+ if(A&&A.variantes&&A.variantes.length>1)h+=`<h3>Versions utilisées</h3><div class="chips">${A.variantes.map(v=>`<span class="chip"><b>${esc(v.v)}</b> · ${nb(v.n)}</span>`).join("")}</div>`;
+ $("#out").innerHTML=h;
+}
+$("#out").addEventListener("click",e=>{const b=e.target.closest("#tabs button");if(!b)return;cur=b.dataset.c;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#lanes").innerHTML=lanes()});
+window.addEventListener("message",e=>{const d=e.data;if(!d||d.type!=="bench2")return;L=d.lignes||[];if(d.nom)NOMM=d.nom;try{A=typeof d.activite==="string"?JSON.parse(d.activite):d.activite}catch(x){A=null}
+ if(!L.length&&!A)return;
+ render()});
+window.parent.postMessage({type:"pret"},"*");
+}
+</script></body></html>
