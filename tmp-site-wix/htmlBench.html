@@ -1,0 +1,58 @@
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent;font-family:Arial,Helvetica,sans-serif;color:#e8ecf6}
+body{overflow:hidden}
+.card{background:rgba(22,34,59,.51);border:1px solid rgba(114,132,171,.5);border-radius:15px;padding:18px 20px;height:100vh;display:flex;flex-direction:column}
+h2{font-size:17px;margin:0;font-weight:700}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.tab{font:inherit;font-size:12px;padding:6px 11px;border-radius:999px;border:1px solid rgba(114,132,171,.5);background:transparent;color:#c9d6f5;cursor:pointer}
+.tab.on{background:#577ed1;border-color:#577ed1;color:#fff}
+.b{font-size:11px;padding:3px 8px;border-radius:999px;border:1px solid rgba(114,132,171,.5);color:#c9d6f5;white-space:nowrap}
+.b.ok{border-color:rgba(76,200,120,.6);color:#9be3b5}.b.wa{border-color:rgba(230,170,40,.6);color:#f1d28a}.b.ko{border-color:rgba(255,120,110,.6);color:#ffb0a8}
+.wrap{flex:1;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{font-size:11px;font-weight:400;color:#9fb0d6;text-align:left;padding:4px 6px;border-bottom:1px solid rgba(114,132,171,.5)}
+td{padding:7px 6px;border-bottom:1px solid rgba(114,132,171,.22);vertical-align:middle}
+.n{text-align:right;white-space:nowrap}.m{color:#9fb0d6;font-size:11px}
+.tb{height:8px;background:rgba(114,132,171,.2);border-radius:4px;overflow:hidden;min-width:50px}.tb i{display:block;height:100%;background:#577ed1;border-radius:4px}.tb i.f{opacity:.45}
+.t{font-weight:700;font-size:14px}
+.ft{font-size:11px;color:#9fb0d6;line-height:1.5;padding-top:8px}
+.ft a{color:#9fc0ff}
+.em{color:#c9d6f5;font-size:13px;line-height:1.6}
+@media(max-width:520px){.hide-s{display:none}}
+</style>
+<div class="card">
+<div class="hd"><h2>Benchmarks réels</h2><span class="b" id="cnt">Partages Studio</span></div>
+<div class="tabs" id="tabs"></div>
+<div class="wrap" id="body"><div class="em">Chargement…</div></div>
+<div class="ft">Temps médian par carte, dans une même qualité seulement (rapide ≈0,6 Mpx, standard ≈1 Mpx, haute ≈2 Mpx). Première génération (chargement du modèle) exclue. <a href="https://www.ia-locale-facile.fr/ma-carte" target="_top">Quel modèle pour ma carte ?</a></div>
+</div>
+<script>
+var L=[],cur=null;
+var NOM={sd15:'SD 1.5 natif',rapide:'Rapide ≈0,6 Mpx',standard:'Standard ≈1 Mpx',haute:'Haute ≈2 Mpx','tres-haute':'Très haute'};
+var ORD=['standard','haute','rapide','sd15','tres-haute'];
+var REL={'confirmé':'ok','fiable':'ok','à confirmer':'wa','indicatif':'ko'};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function fr(x,d){return Number(x).toFixed(d).replace('.',',')}
+function draw(){
+var ls=L.filter(function(l){return l.classe===cur}).sort(function(a,b){return a.medianeS-b.medianeS});
+var mx=Math.max.apply(null,ls.map(function(l){return l.medianeS}))||1;
+var t='<table><tr><th>Carte</th><th class="hide-s">Variante</th><th>Temps par image</th><th class="n hide-s">s / étape</th><th class="n hide-s">Img / min</th><th>Mesures</th></tr>';
+ls.forEach(function(l){t+='<tr><td><b>'+esc(l.carte)+'</b><br><span class="m">'+(l.vramGo?fr(l.vramGo,0)+' Go':'')+'</span></td><td class="hide-s">'+esc(l.variante||'standard')+'<br><span class="m">'+(l.etapes?l.etapes+' étapes':'')+'</span></td><td><div style="display:flex;align-items:center;gap:8px"><div class="tb" style="flex:1"><i class="'+(l.nbMesures<5?'f':'')+'" style="width:'+Math.max(4,Math.round(l.medianeS/mx*100))+'%"></i></div><span class="t">'+fr(l.medianeS,1)+' s</span></div><span class="m">'+fr(l.minS,1)+' à '+fr(l.maxS,1)+' s</span></td><td class="n hide-s">'+(l.sParEtape?fr(l.sParEtape,2):'—')+'</td><td class="n hide-s">'+fr(l.imagesParMinute,1)+'</td><td><span class="b '+(REL[l.fiabilite]||'ko')+'">'+esc(l.fiabilite)+'</span><br><span class="m">'+l.nbMesures+' mesure'+(l.nbMesures>1?'s':'')+' · '+l.nbPc+' PC</span></td></tr>'});
+document.getElementById('body').innerHTML=t+'</table>';
+var tabs=document.querySelectorAll('.tab');for(var i=0;i<tabs.length;i++)tabs[i].className='tab'+(tabs[i].getAttribute('data-c')===cur?' on':'');
+}
+function show(lignes){
+L=lignes||[];
+var n=L.reduce(function(s,l){return s+l.nbMesures},0);
+document.getElementById('cnt').textContent=n?(n+' mesure'+(n>1?'s':'')+' retenue'+(n>1?'s':'')):'Aucune mesure';
+if(!L.length){document.getElementById('tabs').innerHTML='';document.getElementById('body').innerHTML='<div class="em">Pas encore de mesure pour ce modèle. Les premiers chiffres apparaîtront ici dès que des images générées avec Studio seront partagées : temps de calcul, carte graphique, qualité et nombre d\'étapes.</div>';return}
+var cls=ORD.filter(function(c){return L.some(function(l){return l.classe===c})});
+cur=cls[0];
+document.getElementById('tabs').innerHTML=cls.map(function(c){var k=L.filter(function(l){return l.classe===c}).length;return '<button class="tab" data-c="'+c+'">'+NOM[c]+' ('+k+')</button>'}).join('');
+draw();
+}
+document.getElementById('tabs').onclick=function(e){var b=e.target.closest('.tab');if(!b)return;cur=b.getAttribute('data-c');draw()};
+window.onmessage=function(e){var d=e.data;if(d&&d.type==='bench2')show(d.lignes)};
+window.parent.postMessage({type:'pret'},'*');
+</script>
