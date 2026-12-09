@@ -1,17 +1,17 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#fff;--soft:#f4f2ef;--ink:#111;--mute:#5d5853;--rule:#dcd7d0;--brick:#c8371e;--ok:#1d6b3a;--warn:#9a5b00;--bad:#a3241a}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;padding:4px}
+:root{color-scheme:dark;--bg:transparent;--soft:rgba(255,255,255,.06);--ink:#e8ecf6;--mute:#9fb0d6;--rule:rgba(114,132,171,.35);--brick:#577ed1;--ok:#9be3b5;--warn:#f1d28a;--bad:#ffb0a8}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif;padding:4px}
 label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
-input,select{font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:4px;background:var(--soft);color:var(--ink)}
+input,select{color-scheme:dark;font:inherit;font-size:16px;min-height:44px;padding:8px 10px;border:1px solid var(--rule);border-radius:4px;background:var(--soft);color:var(--ink)}
 input[list]{width:min(320px,80vw)}
 .ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chip{min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:22px;background:transparent;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip[aria-pressed=true]{background:#577ed1;color:#fff;border-color:#577ed1}
 :focus-visible{outline:3px solid var(--brick);outline-offset:2px}
 .sum{display:flex;flex-wrap:wrap;gap:8px 28px;margin:4px 0 12px}.sum b{font-size:30px;display:block;line-height:1.1}
-table{width:100%;border-collapse:collapse;font-size:15px}th{font-size:13px;font-weight:500;color:var(--mute);text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px}
+table{width:100%;border-collapse:collapse;font-size:15px}th{font-size:13px;font-weight:500;color:var(--mute);text-align:left;border-bottom:1px solid rgba(114,132,171,.6);padding:6px 8px}
 td{border-bottom:1px solid var(--rule);padding:9px 8px;vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .t{font-weight:700;font-size:17px}.other{color:var(--mute)}.small{font-size:13px}.mute{color:var(--mute)}
 .b{display:inline-block;font-size:13px;padding:1px 8px;border-radius:10px;border:1px solid currentColor;white-space:nowrap}
