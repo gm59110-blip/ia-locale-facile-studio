@@ -5,6 +5,20 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.4 (9 décembre 2026)
+
+### Benchmarks du site
+- **Temps de calcul plus justes** : quand tu partages une création, l'appli indique si c'était la première génération du
+  modèle (son temps compte alors le chargement du modèle, le site l'écarte des moyennes).
+- **Mémoire vidéo réellement utilisée** : la VRAM occupée au plus haut pendant le calcul part avec le partage, pour dire
+  sur le site quelles cartes peuvent vraiment faire tourner chaque modèle.
+- **PC portable sur batterie ou sur secteur**, et un **identifiant anonyme du PC** (une empreinte, impossible à remonter
+  jusqu'à toi) pour compter combien de PC différents confirment un temps.
+- Ces nouvelles infos s'affichent dans la fenêtre de confirmation avant l'envoi, comme les autres.
+
+### Divers
+- Description de FLUX.2 Klein 9B corrigée dans le catalogue.
+
 ## 1.3.3 (7 décembre 2026)
 
 ### Premium
