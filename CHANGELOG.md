@@ -5,6 +5,22 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.5 (10 décembre 2026)
+
+### Nouveau modèle : Ideogram 4.6 Dev
+- **Ideogram 4.6 Dev** rejoint le catalogue (édition gratuite) : le modèle ouvert d'Ideogram, très fort pour le texte dans
+  l'image (affiches, logos), qui crée des images et les retouche sur consigne écrite, en 12 étapes. Avec une image de
+  départ, il ne change que ce que tu demandes et remet le reste à l'identique ; d'autres images peuvent servir de référence.
+- Deux versions : **int8** (9,6 Go, conseillée pour les cartes de 12 à 16 Go) et **bf16** (18,6 Go, pour 24 Go et plus).
+- Fichiers officiels d'Ideogram, derrière une acceptation de licence : accepte la licence sur la page Hugging Face du
+  modèle, puis ajoute ton jeton d'accès dans Réglages > Comptes. Licence Ideogram 4.6 Non-Commercial : usage commercial
+  seulement sous 1 million de dollars de chiffre d'affaires annuel.
+- Un fichier Ideogram 4.6 (.safetensors) déjà sur ton disque est reconnu tout seul.
+
+### Moteur
+- **ComfyUI passe en version 0.48.1**, nécessaire pour Ideogram 4.6. La mise à jour se fait toute seule au démarrage ; tes
+  modèles et extensions sont gardés.
+
 ## 1.3.4 (9 décembre 2026)
 
 ### Benchmarks du site

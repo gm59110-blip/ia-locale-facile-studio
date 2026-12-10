@@ -45,6 +45,7 @@ IA Locale Facile Studio ne livre ni moteur ni modèle. L'installation téléchar
 | Counterfeit V3.0 (gsdf) | CreativeML OpenRAIL-M, avec des restrictions d'usage | https://huggingface.co/gsdf/Counterfeit-V3.0 |
 | DreamShaper XL Turbo v2.1 (Lykon) | CreativeML Open RAIL++-M, avec des restrictions d'usage | https://huggingface.co/Lykon/dreamshaper-xl-v2-turbo |
 | FLUX.3 Image Klein (Black Forest Labs), fichiers officiels pour ComfyUI | FLUX Kommunity License v1.0 : https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/LICENSE.md | https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy |
+| Ideogram 4.6 Dev (Ideogram), fichiers officiels pour ComfyUI | Ideogram 4.6 Non-Commercial License : https://huggingface.co/ideogram-ai/Ideogram-4.6-dev/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL | https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy |
 | SDXL-Lightning 4 et 8 étapes (ByteDance) | CreativeML Open RAIL++-M, avec des restrictions d'usage | https://huggingface.co/ByteDance/SDXL-Lightning |
 | SDXL Refiner 1.0 (Stability AI) | CreativeML Open RAIL++-M, avec des restrictions d'usage | https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0 |
 | SDXL VAE fp16 fix (madebyollin) | MIT | https://huggingface.co/madebyollin/sdxl-vae-fp16-fix |
@@ -90,6 +91,12 @@ L'application ne contient pas ces modèles : elle les télécharge sur demande d
 
   > This FLUX Model is licensed by Black Forest Labs Inc. under the FLUX Kommunity License. Copyright Black Forest Labs Inc. IN NO EVENT SHALL BLACK FOREST LABS INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH USE OF THIS MODEL.
 
+- **Ideogram 4.6 Dev** : Ideogram 4.6 Non-Commercial License
+  (https://huggingface.co/ideogram-ai/Ideogram-4.6-dev/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL) ;
+  usage commercial seulement pour les entreprises sous 1 million de dollars de chiffre d'affaires annuel ; le proposer à
+  d'autres comme service en ligne demande un accord avec Ideogram. Les fichiers sont téléchargés avec le compte Hugging
+  Face de l'utilisateur, après qu'il a accepté la licence sur la page officielle. L'application ne contient ni ne
+  redistribue aucun fichier d'Ideogram 4.6 Dev.
 - **Playground v2.5** : Playground v2.5 is licensed under the Playground v2.5 Community License.
 - **SDXL Turbo** et **Stable Audio** (Stability AI Community License, https://stability.ai/community-license) : l'application
   ne les télécharge plus. Chacun peut les ajouter lui-même (installation manuelle), après inscription auprès de Stability AI.
