@@ -62,6 +62,10 @@ filtre de contenu de l'application reste actif pour ce modèle et ne peut pas ê
 **FLUX.3 Klein.** FLUX Kommunity License : usage commercial des images seulement si ton chiffre d'affaires annuel,
 affiliés compris, est inférieur à 5 millions de dollars. Le filtre de contenu reste actif pour ce modèle.
 
+**Ideogram 4.6 Dev.** Ideogram 4.6 Non-Commercial License : usage non commercial, et usage commercial seulement si
+ton entreprise réalise moins de 1 million de dollars de chiffre d'affaires annuel. Proposer ce modèle à d'autres comme
+service en ligne demande un accord avec Ideogram. Tu acceptes cette licence toi-même sur la page Hugging Face du modèle.
+
 **Playground v2.5.** Une licence de Playground est nécessaire si ton activité principale est la génération d'images et
 dépasse 1 million d'utilisateurs par mois. Usages interdits de son annexe A, dont la justice, le maintien de l'ordre et
 l'immigration.
