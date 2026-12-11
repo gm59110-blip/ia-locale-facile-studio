@@ -107,7 +107,9 @@ class GaleriePartages extends HTMLElement {
     function drawLike(){if(!cur)return;var b=lb.querySelector('.lk'),n=+cur.jaimes||0;
     b.className='b lk'+(cur.moi?' moi':'');b.innerHTML=(cur.moi?'♥':'♡')+' <span>'+(n?n+' ':'')+'J\'aime</span>'}
     function stopMedia(){['video','audio'].forEach(function(k){var m=lb.querySelector(k);try{m.pause()}catch(e){}m.removeAttribute('src');m.removeAttribute('poster');try{m.load()}catch(e){}})}
-    var bodyOv='';
+    /* visionneuse ouverte : la molette et le doigt ne font pas défiler la page derrière (sans toucher au défilement de Wix) */
+    var bloque=function(e){if(lb.scrollHeight<=lb.clientHeight+1)e.preventDefault()};
+    lb.addEventListener('wheel',bloque,{passive:false});lb.addEventListener('touchmove',bloque,{passive:false});
     function open(it){cur=it;stopMedia();var im=lb.querySelector('img');im.src=it.url||it.thumb;im.alt=String(it.prompt||'').slice(0,180);
     var t=it.fichier?it.typeMedia:'';lb.classList.toggle('vid',t==='video');lb.classList.toggle('aud',t==='audio');
     if(t==='video'){var v=lb.querySelector('video');v.poster=it.url||it.thumb;v.src=it.fichier}else if(t==='audio'){lb.querySelector('audio').src=it.fichier}
@@ -117,9 +119,8 @@ class GaleriePartages extends HTMLElement {
     rc.className='b rc'+(ok?' on':'');if(ok)rc.href='ialf://recreer/'+it.id;else rc.removeAttribute('href');
     lb.querySelector('.lk').style.display=ok?'':'none';
     var l=lien(it);lb.querySelector('.sp').style.display=l?'':'none';$('#sh').className='';say('');drawLike();
-    if(!lb.classList.contains('on')){bodyOv=document.documentElement.style.overflow;document.documentElement.style.overflow='hidden'}
     lb.classList.add('on');self.envoyer({type:'vue'})}
-    function close(){if(lb.classList.contains('on'))document.documentElement.style.overflow=bodyOv;lb.classList.remove('on');stopMedia();cur=null;if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(function(){})}
+    function close(){lb.classList.remove('on');stopMedia();cur=null;if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(function(){})}
     $('#x').onclick=close;lb.onclick=function(e){if(e.target===lb)close()};
     document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(pm.className){closeMenu();return}if(!document.fullscreenElement&&lb.classList.contains('on'))close()});
     lb.querySelector('.lk').onclick=function(){if(!cur)return;say('');self.envoyer({type:'jaime',id:cur.id})};
