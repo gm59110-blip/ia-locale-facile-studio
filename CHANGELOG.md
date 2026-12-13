@@ -5,6 +5,68 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.6 (13 décembre 2026)
+
+### Mises à jour de l'appli (gratuite et Premium)
+- **L'appli se met à jour toute seule** : au démarrage, elle regarde sur GitHub si une nouvelle version est publiée
+  (une seule requête) et propose de l'installer avant de travailler hors ligne, avec les nouveautés de la version.
+  Un clic télécharge le zip officiel, vérifie son empreinte SHA-256, remplace le code de l'appli et la redémarre.
+  Python, le moteur, les modèles, les créations et les réglages sont gardés ; en Premium, les fonctions Premium restent
+  en place et le pack de la nouvelle version est récupéré au redémarrage.
+- **Au choix** : « Plus tard », « Ignorer cette version », et une case pour couper la vérification automatique (le bouton
+  « Vérifier maintenant » reste dans Réglages > Général). Une création ou un entraînement en cours bloque l'installation.
+- **Nouvelle fenêtre de démarrage** : l'appli, tes modèles et l'accès depuis le téléphone (QR code, adresse et code)
+  côte à côte. Fenêtre masquée : elle ne revient que pour annoncer une nouvelle version de l'appli.
+
+### Atelier LoRA (Premium)
+- **États enregistrés pendant l'entraînement** : tous les 100 ou 200 pas, le LoRA est enregistré et testé sur 1 à 10
+  images d'essai (prompts, nombre, graine, taille, pas, guidage, force et prompt négatif choisis avant le lancement).
+  Les images arrivent une par une, groupées par état, avec la même graine d'un état à l'autre pour comparer. Chaque état
+  peut devenir le LoRA final ou être gardé à part, même pendant l'entraînement : utile si le LoRA finit surentraîné.
+- **Réglages adaptés à ton PC** : l'appli lit la mémoire vidéo et la mémoire vive, puis choisit pour chaque modèle la
+  meilleure qualité qui tient en mémoire (définition, rang, poids bf16 ou fp8, déchargement), et explique ses choix.
+- **FLUX.2 Klein 4B** : nouvel entraîneur intégré à Studio, comme pour SDXL. Le sujet est appris dès 200 étapes, sans
+  bouillie de pixels, en environ 2 secondes par étape sur une carte de 12 Go (modèle stocké en fp8, 7 Go de mémoire vidéo ; en
+  bf16 dès 16 Go), et le PC ne plante plus. Le LoRA s'entraîne sur **FLUX.2 Klein 4B · Base**, la version faite pour
+  l'entraînement (à télécharger dans Modèles), et s'utilise sur le Klein 4B habituel en 4 étapes : l'entraînement direct
+  sur le Klein 4B distillé abîme les images, il est désactivé avec une explication.
+- **Cartes Intel Arc** : l'entraînement SDXL et SD 1.5 utilise aussi les cartes Intel Arc, et l'atelier lit leur mémoire
+  vidéo pour choisir ses réglages.
+- **SDXL et SD 1.5** : l'optimiseur reprend où il en était entre deux étapes d'entraînement, pour un apprentissage régulier.
+- **Z-Image** : entraînement sur **Z-Image Base · bf16** avec l'entraîneur intégré (environ 2,5 secondes par étape sur 12 Go,
+  modèle stocké en fp8), puis utilisation du LoRA sur Z-Image Turbo en 8 étapes ou sur Base. Personnages, animaux,
+  styles : le sujet est fidèlement reproduit. L'entraînement direct sur Turbo est désactivé avec une explication.
+- **Wan 2.2 TI2V 5B (vidéo)** : nouveau, l'atelier entraîne des LoRA vidéo sur **Wan 2.2 TI2V 5B · fp16** (à télécharger
+  dans Modèles). Le personnage ou l'univers s'apprend sur des images, puis s'utilise en texte → vidéo et en image → vidéo.
+  Environ 1 seconde par étape sur une carte de 12 Go. Les LoRA s'appliquent désormais aussi à la génération vidéo Wan 5B.
+
+### Nouveaux modèles
+- **Chroma1-HD** (Premium) : modèle d'image ouvert de 8,9 milliards de paramètres, styles très variés, en 26 étapes.
+  Versions fp8, GGUF de Q2 à Q8 et bf16 (17,8 Go). La version **Q4_K_M** est offerte dans l'édition gratuite : elle tient dans
+  une carte de 8 Go.
+- **Chroma1-Flash** (Premium) : Chroma1-HD avec le guidage intégré, une image en une douzaine d'étapes. Versions GGUF et bf16.
+- **Z-Image Base** (Premium) : la version non distillée de Z-Image, avec plus de variété et un vrai prompt négatif, en
+  25 étapes. C'est la meilleure base pour entraîner un LoRA Z-Image. Versions int8 (6,2 Go), bf16 (12,3 Go) et GGUF.
+- **Qwen-Image 2.1** et **Qwen-Image 2.1 Turbo** (ajout manuel) : créer et retoucher avec le même modèle, texte lisible
+  dans l'image, en 25 étapes ou en 8 étapes. Licence Qwen Research (pas d'usage commercial) : le modèle s'installe à la
+  main depuis la page Modèles, après avoir pris connaissance de sa licence.
+- **Fibo 2.0 Dev** et **Fibo 2.0 Edit Turbo** (ajout manuel) : création et retouche sur consigne écrite par Bria, entraîné
+  sur des images sous licence. Licence CC BY-NC 4.0 (pas d'usage commercial), installation manuelle.
+
+### Ideogram 4.6 Dev
+- **Retoucher une zone** et **étendre l'image** fonctionnent maintenant avec Ideogram 4.6 (menu Éditer) : seule la zone
+  peinte, ou la partie ajoutée sur les côtés, est recalculée, le reste garde exactement ses pixels. Avant, ces outils
+  affichaient « Cette fonction demande FLUX.2 Klein, FLUX.3 ou SDXL ».
+
+### Cartes graphiques
+- **Intel Arc** : nom de la carte affiché proprement partout (fini les « xpu » et les ® ou ™), message clair sur la
+  mémoire partagée et la vitesse.
+- **Versions « 4 bits NVIDIA » (nvfp4)** : réservées aux cartes NVIDIA, accélérées sur les RTX série 50. Sur une autre carte
+  (NVIDIA plus ancienne, Intel Arc), l'appli ne les conseille plus et l'indique sur la ligne de la version : elle choisit
+  une version 8 bits ou GGUF.
+- **Sans carte graphique compatible** : l'appli l'explique dès l'accueil (création d'images et de vidéos avec une carte
+  NVIDIA ou Intel Arc d'au moins 6 Go ; l'assistant IA fonctionne sans). Les cartes AMD ne sont pas prises en charge.
+
 ## 1.3.5 (10 décembre 2026)
 
 ### Nouveau modèle : Ideogram 4.6 Dev
