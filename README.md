@@ -32,6 +32,8 @@ Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-l
   l'application prépare tout et te propose les modèles qui tournent bien sur ta machine.
 - **Des modèles récents et libres.** FLUX.2 Klein, Wan 2.2, Qwen3… téléchargés depuis les pages officielles de leurs
   auteurs, avec leur licence affichée.
+- **Toujours à jour.** Au démarrage, l'application te propose la nouvelle version et l'installe en un clic, en gardant
+  tes modèles, tes créations et tes réglages.
 - **Propre.** Tout est installé dans le dossier de l'application : pour désinstaller, tu supprimes le dossier.
 
 ## Ce que tu peux faire
@@ -60,8 +62,8 @@ Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-l
 ## Configuration nécessaire
 
 - **Windows 10 ou 11** (64 bits).
-- **Carte graphique NVIDIA** avec au moins **6 Go** de mémoire vidéo (8 Go ou plus conseillés). Les cartes Intel Arc
-  sont prises en charge à titre expérimental.
+- **Carte graphique NVIDIA ou Intel Arc** avec au moins **6 Go** de mémoire vidéo (8 Go ou plus conseillés). Sur Intel Arc,
+  l'application installe le moteur Intel (XPU).
 - **16 Go** de mémoire vive, **40 Go** d'espace disque libre.
 - Une connexion Internet **pour l'installation** et le téléchargement des modèles seulement.
 
@@ -102,10 +104,10 @@ Les fois suivantes, `Demarrer.cmd` ouvre l'application en quelques secondes, **m
 | | Gratuite | Premium |
 |---|---|---|
 | **Prix** | Gratuite, sans limite de durée | 19,99 € jusqu'au 4 janvier 2027 (prix de lancement), ensuite 29,99 €. Paiement unique, sans abonnement |
-| **Images** | FLUX.2 Klein 4B, Qwen-Image et Qwen-Image-Edit, SenseNova U1.6, Ideogram 4.6 Dev, Stable Diffusion 1.5, SDXL | tous les modèles du catalogue (Z-Image Turbo, Ming-Image, FLUX.1 schnell, FLUX.2 Klein Base…) |
+| **Images** | FLUX.2 Klein 4B, Qwen-Image et Qwen-Image-Edit, SenseNova U1.6, Ideogram 4.6 Dev, Chroma1-HD (version Q4), Stable Diffusion 1.5, SDXL | tous les modèles du catalogue (Z-Image Turbo et Base, Chroma1-HD et Chroma1-Flash, Ming-Image, FLUX.1 schnell, FLUX.2 Klein Base…) |
 | **Vidéos** | Wan 2.2 (5B) | les autres modèles vidéo du catalogue (Wan 2.2 14B, LTX-2.5…) et « Copier un mouvement » (Wan Animate 2) |
 | **Modèles** | catalogue gratuit | recherche sur Hugging Face et Civitai, installation manuelle, import, dossiers de modèles existants |
-| **Fonctions** | création, retouche, traduction du prompt, chat, bibliothèque | LoRA, séries d'images, atelier LoRA, assistant de code et applis Android, accès depuis le téléphone, options administrateur |
+| **Fonctions** | création, retouche, traduction du prompt, chat, bibliothèque | LoRA, séries d'images, atelier LoRA (SDXL, SD 1.5, FLUX.2 Klein, Z-Image et LoRA vidéo Wan 2.2), assistant de code et applis Android, accès depuis le téléphone, options administrateur |
 
 **L'édition gratuite est la version d'essai** : même moteur, même installation, même interface. Si elle fonctionne sur
 ton PC, l'édition Premium y fonctionnera aussi. L'édition Premium s'achète directement dans l'application
@@ -124,7 +126,7 @@ Non. Tout est calculé sur ton PC. L'application ne se connecte que pour téléc
 le demandes (mise à jour des modèles, achat de l'édition Premium).
 
 **Ça marche sans carte NVIDIA ?**
-Les cartes Intel Arc sont prises en charge à titre expérimental. Sans carte graphique compatible, seuls le chat et la
+Oui, avec une carte Intel Arc : l'application installe le moteur Intel (XPU). Sans carte graphique compatible, seuls le chat et la
 bibliothèque fonctionnent. Essaie l'édition gratuite : elle te le dira.
 
 **Comment désinstaller ?**
