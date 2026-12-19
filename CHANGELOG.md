@@ -5,6 +5,12 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.7 (19 décembre 2026)
+
+### Concours d'images IA spécial Noël
+- **Date corrigée sur la bannière** : le concours se termine le **24 décembre 2026 à minuit** (heure de Paris), comme
+  l'indique le règlement. La bannière de l'onglet Créer affichait par erreur le 25 décembre.
+
 ## 1.3.6 (13 décembre 2026)
 
 ### Mises à jour de l'appli (gratuite et Premium)
