@@ -23,6 +23,20 @@
 
 Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-la sur le site avec le bouton « Partager sur le site » avant le **24 décembre 2026 à minuit**, et tente ta chance : 5 gagnants tirés au sort passent en Premium automatiquement avant le 28 décembre. [Lire le règlement du concours](https://www.ia-locale-facile.fr/concours-noel?utm_source=github&utm_medium=readme&utm_campaign=concours-noel)
 
+## Nouveautés de la version 1.3.8
+
+La version 1.3.8 d'IA Locale Facile Studio (édition gratuite) apporte notamment :
+
+- **Muse Glimmer 1.5 30B (Premium).** Nouveau modèle de langue de Meta pour le code, les outils et la discussion. Il voit les images et les vidéos. Deux versions : IQ2_XXS pour les cartes de 12 Go et Q3_K_XL pour celles de 16 Go. Licence Apache 2.0, avec la politique d'usage de Meta.
+- **Moteur de chat llama.cpp b13526.** Muse Glimmer 1.5 en a besoin. Le moteur se met à jour au téléchargement du modèle.
+- **Redémarrage guidé après l'achat Premium.** Une fenêtre reste affichée avec « Redémarrer maintenant » et « Plus tard », aussi quand une licence offerte arrive toute seule.
+- **Activation manuelle.** Dans la fenêtre Premium, un encart repliable permet de coller sa clé puis d'installer le pack (.zip), pratique sur un PC hors ligne ou pour réactiver une licence.
+- **Rapport de diagnostic.** Dans Réglages > Général, « Copier le rapport de diagnostic » copie la version, la carte graphique, la mémoire, l'état du moteur et les dernières lignes du journal, sans clés, jetons ni nom d'utilisateur Windows.
+- **Mises à jour plus sûres.** L'empreinte SHA-256 est obligatoire. En cas d'erreur, l'application remet automatiquement ses anciens fichiers en place.
+- **Édition gratuite.** L'application n'écoute plus que sur ce PC ; l'accès téléphone reste réservé à Premium.
+
+Le détail figure dans le [journal des modifications](CHANGELOG.md).
+
 ## Pourquoi IA Locale Facile Studio ?
 
 - **Tout reste chez toi.** Tes prompts, tes images et tes conversations ne quittent jamais ton PC. Une fois les modèles
@@ -33,7 +47,8 @@ Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-l
 - **Des modèles récents et libres.** FLUX.2 Klein, Wan 2.2, Qwen3… téléchargés depuis les pages officielles de leurs
   auteurs, avec leur licence affichée.
 - **Toujours à jour.** Au démarrage, l'application te propose la nouvelle version et l'installe en un clic, en gardant
-  tes modèles, tes créations et tes réglages.
+  tes modèles, tes créations et tes réglages. L'empreinte SHA-256 est obligatoire ; en cas d'erreur, les anciens
+  fichiers sont remis en place.
 - **Propre.** Tout est installé dans le dossier de l'application : pour désinstaller, tu supprimes le dossier.
 
 ## Ce que tu peux faire
@@ -43,7 +58,7 @@ Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-l
 | 🎨 **Créer** | Images à partir d'un texte, en français : le prompt est traduit et enrichi pour le modèle. Styles prêts à l'emploi, formats, file d'attente, image de référence en un clic. |
 | ✏️ **Retoucher** | Retouche précise, retirer le fond, changer le format, modifier le texte d'une image, restyler, portrait pro, photo de profil… |
 | 🎬 **Vidéo** | Courtes vidéos à partir d'un texte ou d'une image (Wan 2.2). |
-| 💬 **Chat** | Un assistant de conversation local : réponses structurées, tableaux, export PDF/Word/Excel, et il peut te proposer un prompt d'image prêt à lancer. |
+| 💬 **Chat** | Un assistant de conversation local : réponses structurées, tableaux, export PDF/Word/Excel, et il peut te proposer un prompt d'image prêt à lancer. En Premium, Muse Glimmer 1.5 30B voit aussi les images et les vidéos. |
 | 🖼️ **Bibliothèque** | Toutes tes créations, avec leur prompt, favoris, recherche et diaporama. |
 | 🎞️ **Studio** | Mini-films et mangas : chaque plan part de la dernière image du précédent, pour garder la continuité. |
 | 🎵 **Audio** | Musique, voix off, effets sonores et génériques, avec édition et export MP3, selon les modèles installés. |
@@ -87,7 +102,7 @@ Les fois suivantes, `Demarrer.cmd` ouvre l'application en quelques secondes, **m
 - L'application crée son **propre environnement Python isolé** dans son dossier (`runtime/` et `.venv/`) : ton Python,
   tes variables d'environnement et tes autres outils IA ne sont ni modifiés ni utilisés.
 - Le moteur de génération est **ComfyUI** (logiciel libre, GPL-3.0), téléchargé dans `engine/` à une version figée et
-  testée. Le chat utilise **llama.cpp**.
+  testée. Le chat utilise **llama.cpp** (b13526 dans la version 1.3.8).
 - Les modèles déjà présents sur ton disque (dossiers ComfyUI, Forge, etc.) peuvent être **détectés et utilisés sur place**,
   sans copie (édition Premium).
 - Les créations sont **marquées comme générées par IA** (métadonnées et filigrane invisible), comme l'exige le règlement
@@ -107,11 +122,13 @@ Les fois suivantes, `Demarrer.cmd` ouvre l'application en quelques secondes, **m
 | **Images** | FLUX.2 Klein 4B, Qwen-Image et Qwen-Image-Edit, SenseNova U1.6, Ideogram 4.6 Dev, Chroma1-HD (version Q4), Stable Diffusion 1.5, SDXL | tous les modèles du catalogue (Z-Image Turbo et Base, Chroma1-HD et Chroma1-Flash, Ming-Image, FLUX.1 schnell, FLUX.2 Klein Base…) |
 | **Vidéos** | Wan 2.2 (5B) | les autres modèles vidéo du catalogue (Wan 2.2 14B, LTX-2.5…) et « Copier un mouvement » (Wan Animate 2) |
 | **Modèles** | catalogue gratuit | recherche sur Hugging Face et Civitai, installation manuelle, import, dossiers de modèles existants |
-| **Fonctions** | création, retouche, traduction du prompt, chat, bibliothèque | LoRA, séries d'images, atelier LoRA (SDXL, SD 1.5, FLUX.2 Klein, Z-Image et LoRA vidéo Wan 2.2), assistant de code et applis Android, accès depuis le téléphone, options administrateur |
+| **Fonctions** | création, retouche, traduction du prompt, chat, bibliothèque | LoRA, séries d'images, atelier LoRA (SDXL, SD 1.5, FLUX.2 Klein, Z-Image et LoRA vidéo Wan 2.2), Muse Glimmer 1.5 30B, assistant de code et applis Android, accès depuis le téléphone, options administrateur |
 
 **L'édition gratuite est la version d'essai** : même moteur, même installation, même interface. Si elle fonctionne sur
 ton PC, l'édition Premium y fonctionnera aussi. L'édition Premium s'achète directement dans l'application
-(Réglages > Licence) et s'installe toute seule après le paiement. Conditions générales de vente : https://www.ia-locale-facile.fr/cgv
+(Réglages > Licence) et s'installe toute seule après le paiement. Une fenêtre propose alors de redémarrer
+maintenant ou plus tard. Tu peux aussi coller ta clé et installer le pack (.zip) à la main, utile hors ligne
+ou pour réactiver une licence. Conditions générales de vente : https://www.ia-locale-facile.fr/cgv
 
 ## Modèles et licences
 
@@ -154,7 +171,9 @@ L'application est fournie en l'état, sans assistance. Des tutoriels et des test
 
 *English: IA Locale Facile Studio is a fully local AI creation studio for Windows (images, video, chat, audio). No
 subscription, no cloud: everything runs on your own NVIDIA GPU. The interface is available in English, German and
-Spanish (Settings > Language). Download the free edition: [IA-Locale-Facile-Studio.zip](https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip).*
+Spanish (Settings > Language). Version 1.3.8 adds Muse Glimmer 1.5 30B (Premium), llama.cpp b13526, guided restart
+after a Premium purchase, manual activation, a diagnostic report and safer updates. Download the free edition:
+[IA-Locale-Facile-Studio.zip](https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip).*
 
 <sub>IA Locale Facile Studio est un logiciel propriétaire, gratuit dans son édition gratuite. Le code n'est pas libre :
 voir la [licence d'utilisation](docs/LICENCE-UTILISATEUR.md). Les noms de modèles et de logiciels cités appartiennent à
