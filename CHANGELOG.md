@@ -5,6 +5,38 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.8 (23 décembre 2026)
+
+### Modèles de langue (Premium)
+- **Nouveau modèle Muse Glimmer 1.5 30B** (Meta) : code, outils et discussion, voit les images et les vidéos. Deux versions :
+  IQ2_XXS pour les cartes de 12 Go et Q3_K_XL pour celles de 16 Go. Licence Apache 2.0, avec la politique d'usage de Meta.
+- **Moteur de chat mis à jour** (llama.cpp b13526) : Muse Glimmer 1.5 en a besoin. Il se met à jour au téléchargement du modèle.
+
+### Sécurité et fiabilité
+- **Redémarrage guidé après l'achat Premium** : une fenêtre reste affichée avec « Redémarrer maintenant » et « Plus tard »,
+  aussi quand une licence offerte arrive toute seule. Plus besoin de passer par l'icône près de l'horloge.
+- **Activation manuelle** : dans la fenêtre Premium, un encart repliable permet de coller sa clé puis d'installer le pack (.zip),
+  pratique sur un PC hors ligne ou pour réactiver une licence.
+- **Pages web ajoutées au chat** : l'appli refuse les adresses du PC ou du réseau local (y compris après une redirection)
+  et ne lit que des pages texte de 5 Mo au plus.
+- **Mise à jour de l'appli plus sûre** : l'empreinte SHA-256 est obligatoire, les nouveaux composants sont installés avant
+  de remplacer le code, et en cas d'erreur l'appli remet automatiquement ses anciens fichiers en place.
+- **Envois de fichiers mieux protégés** : images, vidéos, voix et documents sont reçus par morceaux avec une taille maximale,
+  sont traités sans figer l'appli, et un envoi trop lourd n'efface plus le document du même nom déjà présent.
+- **Édition gratuite** : l'appli n'écoute plus que sur ce PC (l'accès téléphone reste réservé à Premium). Si le port de
+  l'appli est déjà pris par un autre logiciel, un message clair s'affiche au lieu d'une fenêtre vide.
+- **Rapport de diagnostic** : nouveau bouton « Copier le rapport de diagnostic » dans Réglages > Général (version, carte
+  graphique, mémoire, état du moteur et dernières lignes du journal), sans clés, jetons ni nom d'utilisateur Windows.
+- **Petites corrections** : une annulation d'installation arrête aussi les programmes lancés en arrière-plan, deux
+  sauvegardes ne peuvent plus démarrer en même temps, et les copies de sécurité de l'agent de code ne s'écrasent plus.
+
+### Corrections
+- **Effets sonores et voix** : l'appli attend que la mémoire du moteur d'images soit libérée avant de lancer le moteur audio, refait
+  l'essai une fois en cas d'arrêt brutal ou de carte graphique pleine, et n'affiche plus un avertissement technique à la place de l'erreur.
+- **Images et vidéos** : si la lecture d'un modèle échoue parce que la mémoire vive est presque pleine, l'appli libère la mémoire et recommence une fois.
+- **Résultat introuvable** : une création terminée n'est plus signalée comme ratée quand le moteur écrit son historique avec retard.
+- **Partage des sons** : le modèle utilisé est enregistré avec chaque musique et chaque effet.
+
 ## 1.3.7 (19 décembre 2026)
 
 ### Concours d'images IA spécial Noël
