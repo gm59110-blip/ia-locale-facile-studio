@@ -5,6 +5,14 @@ Toutes les versions d'IA Locale Facile Studio. Le fichier à télécharger s'app
 <https://github.com/gm59110-blip/ia-locale-facile-studio/releases/latest/download/IA-Locale-Facile-Studio.zip>
 donne toujours la dernière version.
 
+## 1.3.9 (27 décembre 2026)
+
+### Concours de la plus belle carte de vœux 2027
+- **5 licences Premium à gagner** : crée une carte de vœux 2027 avec Qwen-Image 2512 (gratuit), le modèle qui écrit bien le texte
+  dans l'image, et partage-la sur le site avant le **31 janvier 2027 à minuit** (heure de Paris). Le jury choisit les 5 plus
+  belles. La bannière de l'onglet Créer mène au règlement.
+- La bannière du concours de Noël, terminé, est retirée.
+
 ## 1.3.8 (23 décembre 2026)
 
 ### Modèles de langue (Premium)

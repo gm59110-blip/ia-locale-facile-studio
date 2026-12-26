@@ -17,11 +17,11 @@
 
 ![L'écran Créer : l'image apparaît en grand au-dessus du prompt](images/creer.jpg)
 
-## 🎄 Concours de Noël 2026 : 5 licences Premium à gagner
+## 💌 Concours : la plus belle carte de vœux 2027, 5 licences Premium à gagner
 
-<p align="center"><a href="https://www.ia-locale-facile.fr/concours-noel?utm_source=github&utm_medium=readme&utm_campaign=concours-noel"><img src="images/concours-noel.webp" width="640" alt="Concours d'image IA spécial Noël : 5 licences Premium à gagner"></a></p>
+<p align="center"><a href="https://www.ia-locale-facile.fr/concours-voeux-2027?utm_source=github&utm_medium=readme&utm_campaign=concours-voeux-2027"><img src="images/concours-voeux-2027.webp" width="640" alt="Concours de la plus belle carte de vœux 2027 : 5 licences Premium à gagner"></a></p>
 
-Crée une image sur le thème de Noël avec FLUX.2 Klein 4B (gratuit), partage-la sur le site avec le bouton « Partager sur le site » avant le **24 décembre 2026 à minuit**, et tente ta chance : 5 gagnants tirés au sort passent en Premium automatiquement avant le 28 décembre. [Lire le règlement du concours](https://www.ia-locale-facile.fr/concours-noel?utm_source=github&utm_medium=readme&utm_campaign=concours-noel)
+Crée ta carte de vœux 2027 avec Qwen-Image 2512 (gratuit), le modèle qui écrit bien le texte dans l'image, et partage-la sur le site avec le bouton « Partager sur le site » avant le **31 janvier 2027 à minuit** (heure de Paris). Le jury choisit les 5 plus belles, et les gagnants passent en Premium automatiquement au plus tard le 10 février 2027. Il faut une carte graphique d'au moins 10 à 12 Go. [Lire le règlement du concours](https://www.ia-locale-facile.fr/concours-voeux-2027?utm_source=github&utm_medium=readme&utm_campaign=concours-voeux-2027)
 
 ## Nouveautés de la version 1.3.8
 
